@@ -1,5 +1,3 @@
-# Recipe > Basic Todo
-
 With this recipe, you will be able to perform the following actions:
 
 `todo add "Buy some milk"`
